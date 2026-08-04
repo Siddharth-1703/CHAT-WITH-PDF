@@ -122,11 +122,3 @@ with st.spinner("Building RAG Chain"):
     if st.button("Get Answer"):
       with st.spinner("Wait.."):
         st.write_stream(rag_chain.stream(user_question))
-      
-
-
-
-
-
-
-
