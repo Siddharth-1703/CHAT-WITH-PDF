@@ -1,5 +1,5 @@
 langchain
-langchain_community
+langchain-community
 langchain-google-genai
 sentence-transformers
 faiss-cpu
